@@ -1,3 +1,9 @@
+# Model training and tests
+
+Marine-data experiments for local model training, prediction API development, and tests. Start here for the model workflow rather than the integrated dashboard.
+
+**Related repos:** [Integrated dashboard](https://github.com/Harshasr42/ocean-integrated-platform) · [FastAPI backend](https://github.com/Harshasr42/ocean-mvp-backend) · [Earlier demo with mock storage](https://github.com/Harshasr42/-ocean-mvp-streamlit-demo)
+
 ## Local dev & tests
 
 1. Create a fresh venv (do not commit it):
